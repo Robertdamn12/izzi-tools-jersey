@@ -1,5 +1,5 @@
 # Izzi Tools Jersey - RC1
-version=6.0.0.3
+version=6.0.0.4
 display_version=V6.0 Commercial RC1
-notes=Quick Preparation, Sizing, Numerator, Nesting dan Preflight.\nImpor Excel dinamis dan aktivasi lisensi melalui Docker.
+notes=Pengujian sistem pembaruan online Izzi Tools Jersey berhasil.
 download_url=
