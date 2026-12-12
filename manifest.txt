@@ -1,5 +1,5 @@
 # Izzi Tools Jersey - RC1
 version=6.0.0.4
 display_version=V6.0 Commercial RC1
-notes=Pengujian sistem pembaruan online Izzi Tools Jersey berhasil.
-download_url=
+notes=Pengujian tombol unduh update.
+download_url=https://github.com/Robertdamn12/izzi-tools-jersey
